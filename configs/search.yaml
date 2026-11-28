@@ -1,0 +1,11 @@
+# Adjust these deliberately during experiments; record results in the lab notes.
+chunking:
+  chunk_size: 1000
+  chunk_overlap: 200
+hybrid_search:
+  vector_weight: 0.4
+  bm25_weight: 0.6
+  rrf_k: 60
+retrieval:
+  default_top_k: 5
+  multi_query_count: 3
